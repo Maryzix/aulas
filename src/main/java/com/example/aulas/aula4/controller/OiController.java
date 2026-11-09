@@ -22,7 +22,7 @@ import org.springframework.web.bind.annotation.*;
         public String olaPorNome(@PathVariable String nome) {
             return "Olá, " + nome + "!";
         }
-        // GET /aula4/saudacao?nome=Bia -> Seja bem-vinda, Bia!
+        // GET /aula4/saudacao?nome=Mary -> Seja bem-vinda, Bia!
         // GET /aula4/saudacao -> Seja bem-vinda, visitante!
         @GetMapping("/saudacao")
         public String saudacao(@RequestParam(defaultValue = "visitante") String nome) {
